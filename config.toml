@@ -6,5 +6,6 @@ parallel-jobs = 1
 [YouTube-Morphe]
 app-name = "YouTube"
 build-mode = "module"
+version = "experimental"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
